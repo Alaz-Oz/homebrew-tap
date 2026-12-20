@@ -12,9 +12,10 @@ cask "net-info" do
     strategy :github_latest
   end
   
+  depends_on macos: ">= :ventura"
+  
   app "Net Info.app"
 
-  depends_on macos: >= :ventura
   zap trash: [
          "~/Desktop/Net Info.app",
          "~/Library/Application Scripts/oz.alaz.Net-Info",
