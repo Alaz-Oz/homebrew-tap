@@ -4,7 +4,7 @@ cask "net-info" do
 
   url "https://github.com/Alaz-Oz/Net-Info/releases/download/v#{version}/Net.Info.zip"
   name "Net Info"
-  desc "Shows network speed in the macOS menu bar"
+  desc "Shows network speed in the menu bar"
   homepage "https://github.com/Alaz-Oz/Net-Info"
 
   livecheck do
