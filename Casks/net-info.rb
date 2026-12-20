@@ -6,7 +6,22 @@ cask "net-info" do
   name "Net Info"
   desc "Shows network speed in the macOS menu bar"
   homepage "https://github.com/Alaz-Oz/Net-Info"
-  depends_on macos: ">= :ventura"
 
+  livecheck do
+    url "https://github.com/Alaz-Oz/Net-Info/releases/latest"
+    strategy :github_latest
+  end
+  
   app "Net Info.app"
+
+  depends_on macos: ">= :ventura"
+  
+  # Check that each path belongs to the app.
+  # Documentation: https://docs.brew.sh/Cask-Cookbook#zap-creation
+  zap trash: [
+         "~/Desktop/Net Info.app",
+         "~/Library/Application Scripts/oz.alaz.Net-Info",
+         "~/Library/Containers/oz.alaz.Net-Info",
+         "~/Library/Preferences/oz.alaz.Net-Info.plist",
+       ]
 end
