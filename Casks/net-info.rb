@@ -6,6 +6,7 @@ cask "net-info" do
   name "Net Info"
   desc "Shows network speed in the macOS menu bar"
   homepage "https://github.com/Alaz-Oz/Net-Info"
+  depends_on macos: ">= :ventura"
 
   app "Net Info.app"
 end
