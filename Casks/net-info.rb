@@ -14,8 +14,7 @@ cask "net-info" do
   
   app "Net Info.app"
 
-  depends_on macos: ":ventura"
-  
+  depends_on macos: ">= :ventura"  
   zap trash: [
          "~/Desktop/Net Info.app",
          "~/Library/Application Scripts/oz.alaz.Net-Info",
