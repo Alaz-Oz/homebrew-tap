@@ -14,10 +14,8 @@ cask "net-info" do
   
   app "Net Info.app"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
   
-  # Check that each path belongs to the app.
-  # Documentation: https://docs.brew.sh/Cask-Cookbook#zap-creation
   zap trash: [
          "~/Desktop/Net Info.app",
          "~/Library/Application Scripts/oz.alaz.Net-Info",
