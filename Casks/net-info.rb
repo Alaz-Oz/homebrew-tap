@@ -11,15 +11,15 @@ cask "net-info" do
     url "https://github.com/Alaz-Oz/Net-Info/releases/latest"
     strategy :github_latest
   end
-  
-  depends_on macos: ">= :ventura"
-  
+
+  depends_on macos: :ventura
+
   app "Net Info.app"
 
   zap trash: [
-         "~/Desktop/Net Info.app",
-         "~/Library/Application Scripts/oz.alaz.Net-Info",
-         "~/Library/Containers/oz.alaz.Net-Info",
-         "~/Library/Preferences/oz.alaz.Net-Info.plist",
-       ]
+    "~/Desktop/Net Info.app",
+    "~/Library/Application Scripts/oz.alaz.Net-Info",
+    "~/Library/Containers/oz.alaz.Net-Info",
+    "~/Library/Preferences/oz.alaz.Net-Info.plist",
+  ]
 end
