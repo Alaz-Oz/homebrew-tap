@@ -1,0 +1,11 @@
+cask "net-info" do
+  version "1.3.2"
+  sha256 "e7dc6a0411dca582e367c0c08181172d555efbe29186f6cccb03b1728bf9b511"
+
+  url "https://github.com/Alaz-Oz/Net-Info/releases/download/v#{version}/Net.Info.zip"
+  name "Net Info"
+  desc "Shows network speed in the macOS menu bar"
+  homepage "https://github.com/Alaz-Oz/Net-Info"
+
+  app "Net Info.app"
+end
